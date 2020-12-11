@@ -30,7 +30,7 @@
 ### 10. Una vez completada la instalación presionaremos next para abrir el programa
 ![](https://github.com/TupoJohn/UF3_A4-Wordpress/blob/main/10.%20Una%20vez%20completada%20la%20instalaci%C3%B3n%20presionaremos%20next%20para%20abrir%20el%20programa.PNG)
 
-# Instalación de Wordpress en local
+# Instalación de WordPress en local
 
 ### 1. Entramos en localhost.com y le damos a phpMyAdmin
 ![](https://github.com/TupoJohn/UF3_A4-Wordpress/blob/main/11.%20Entramos%20en%20localhost.com%20y%20le%20damos%20a%20phpMyAdmin.PNG)
@@ -44,4 +44,23 @@
 ### 4. Entramos a cuentas de usuario y le damos a agregar cuenta de usuario
 ![](https://github.com/TupoJohn/UF3_A4-Wordpress/blob/main/14.%20Entramos%20a%20cuentas%20de%20usuario%20y%20le%20damos%20a%20agregar%20cuenta%20de%20usuario.PNG)
 
+### 5. Ponemos el nombre de usuario y una contraseña, seleccionamos los privilegios globales y clicamos abajo del todo en continuar.
+![](https://github.com/TupoJohn/UF3_A4-Wordpress/blob/main/15.%20Ponemos%20el%20nombre%20de%20usuario%20y%20una%20contrase%C3%B1a%2C%20seleccionamos%20los%20privilegios%20globales%20y%20clicamos%20abajo%20del%20todo%20en%20continuar..PNG)
+
+### 6. Por ultimo copiamos la carpeta de WordPress en el archivo de xampp que esta en el disco duro c.
+![](https://github.com/TupoJohn/UF3_A4-Wordpress/blob/main/16.%20Por%20ultimo%20copiamos%20la%20carpeta%20de%20wordpress%20en%20el%20achivo%20de%20xampp%20que%20esta%20en%20el%20disco%20duro%20c..PNG)
+
+## Instalación de WordPress desde Xampp
+
+### 1. Entramos en localhost WordPress para comenzar la instalación y ponemos la misma información que tenemos en el localhost.
+![](https://github.com/TupoJohn/UF3_A4-Wordpress/blob/main/1.%20Entramos%20en%20localhost%20wordpress%20para%20comenzar%20la%20instalaci%C3%B3n%20y%20ponemos%20la%20misma%20informacion%20que%20tenemos%20en%20el%20localhost.PNG)
+
+### 2. Seguidamente tenemos que completar la información necesaria para instalar WordPress
+![](https://github.com/TupoJohn/UF3_A4-Wordpress/blob/main/2.%20Seguidamente%20tenemos%20que%20completar%20la%20informaci%C3%B3n%20necesaria%20para%20instalar%20wordpress.PNG)
+
+### 3. Se habrá creado correctamente
+![](https://github.com/TupoJohn/UF3_A4-Wordpress/blob/main/3.%20Se%20habr%C3%A1%20creado%20correctamente.PNG)
+
+### 4. Iniciamos sesión para acceder a WordPress
+https://github.com/TupoJohn/UF3_A4-Wordpress/blob/main/4.%20Iniciamos%20sesi%C3%B3n%20para%20acceder%20a%20wordpress.PNG
 
