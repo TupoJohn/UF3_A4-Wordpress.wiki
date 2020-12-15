@@ -62,5 +62,6 @@
 ![](https://github.com/TupoJohn/UF3_A4-Wordpress/blob/main/3.%20Se%20habr%C3%A1%20creado%20correctamente.PNG)
 
 ### 4. Iniciamos sesión para acceder a WordPress
-https://github.com/TupoJohn/UF3_A4-Wordpress/blob/main/4.%20Iniciamos%20sesi%C3%B3n%20para%20acceder%20a%20wordpress.PNG
+![](https://github.com/TupoJohn/UF3_A4-Wordpress/blob/main/4.%20Iniciamos%20sesi%C3%B3n%20para%20acceder%20a%20wordpress.PNG)
+
 
