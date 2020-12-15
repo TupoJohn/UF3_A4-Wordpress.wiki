@@ -74,5 +74,40 @@ Seguidamente, este manual se ha sacado a partir del manual de la pagina oficial 
 * Una opción sería crearlo en local sobre un servidor XAMPP o LAMPP y posteriormente subirlo a un hosting .
 * Otra opción que ha tenido mucho éxito es hacer uso de algunas empresas de hosting que ya proveen  una lista de CMS a instalar (WordPress, Joomla) facilitándote el proceso. Ejemplo de estas empresas de hosting sería hostinger, 1&1 o cdmon. Por ejemplo, una de las ventajas de estas empresas es que ofrece en un solo clic, desde tu panel de control la posibilidad de  instalar tus aplicaciones preferidas, para configurar y publicar tu web de forma fácil y rápida.
 
-### 2. Documentación técnica en las lenguas oficiales
+### 2. Identificación de las versiones utilizadas de los elementos involucrados: XAMPP (PHP, MySQL, Apache), WordPress, SO donde es descarga la aplicación.
+
+![](https://github.com/TupoJohn/UF3_A4-Wordpress/blob/main/version%20xampp.PNG)
+
+## Glossario
+
+### Back end y ruta de acceso
+Para entrar al back end en localhost tendremos que poner la siguiente url con los servicios de Xampp abiertos, nos pedirá el usuario y la contraseña y seguidamente se nos abrirá la pagina de WordPress: localhost/wordpress/wp-admin/
+
+### Front end y ruta de acceso
+Para entrar al front end en localhost tendremos que poner la siguiente url con los servicios de Xampp abiertos: http://localhost/wordpress/
+
+### Database de xampp
+Para entrar a la base de datos tendremos que tener los servicios de xampp abiertos y entrar a la pestaña de phpMyAdmin que se encuentra arriba a la derecha de la pagina de localhost: http://localhost/phpmyadmin/server_databases.php
+
+### Htdocs 
+Es donde se guardan los archivos de tu localhost en tu maquina física, la ruta es en el explorador de archivos en el disco c: "xampp/htdocs"
+
+### PHP
+PHP (Hypertext Preprocessor) es un lenguaje de código abierto muy popular especialmente adecuado para el desarrollo web y que puede ser incrustado en HTML. 
+
+### phpMyAdmin
+Es donde podemos administrar nuestras bases de datos, crear usuarios y instalar bases de datos, entre ellas WordPress: http://localhost/phpmyadmin/
+
+### Role
+Los roles de WordPress son las capacidades o permisos que tiene cada perfil de usuario en este CMS. De esta manera, podrás crear diferentes perfiles de usuario en tu web de manera que no todos tengan las mismas capacidades.
+
+### Web Server
+Un servidor web es un software que hace uso del HTTP (Hypertext Transfer Protocol) para almacenar los archivos que forman los sitios web y mostrarlos a los usuarios cuando estos lo solicitan. Por lo tanto, cualquier tipo de sitio web requiere de un servidor de este tipo.
+
+### Widgets
+Los widgets son una parte de WordPress que realiza una función específica: agregar contenido y estructura adicional en la barra lateral o pie de página.
+
+
+
+
 
