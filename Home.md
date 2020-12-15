@@ -78,7 +78,7 @@ Seguidamente, este manual se ha sacado a partir del manual de la pagina oficial 
 
 ![](https://github.com/TupoJohn/UF3_A4-Wordpress/blob/main/version%20xampp.PNG)
 
-## Glossario
+## Glosario
 
 ### Back end y ruta de acceso
 Para entrar al back end en localhost tendremos que poner la siguiente url con los servicios de Xampp abiertos, nos pedirá el usuario y la contraseña y seguidamente se nos abrirá la pagina de WordPress: localhost/wordpress/wp-admin/
