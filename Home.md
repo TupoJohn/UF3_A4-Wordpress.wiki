@@ -32,6 +32,10 @@
 
 # Instalación de WordPress en local
 
+Antes de comenzar, tienes que realizar estos pasos que se encuentran en la pagina oficial de WordPress: https://wordpress.org/support/article/first-steps-with-wordpress/
+
+Seguidamente, este manual se ha sacado a partir del manual de la pagina oficial de WordPress: https://wordpress.org/support/article/how-to-install-wordpress/
+
 ### 1. Entramos en localhost.com y le damos a phpMyAdmin
 ![](https://github.com/TupoJohn/UF3_A4-Wordpress/blob/main/11.%20Entramos%20en%20localhost.com%20y%20le%20damos%20a%20phpMyAdmin.PNG)
 
@@ -62,9 +66,13 @@
 ![](https://github.com/TupoJohn/UF3_A4-Wordpress/blob/main/3.%20Se%20habr%C3%A1%20creado%20correctamente.PNG)
 
 ### 4. Iniciamos sesión para acceder a WordPress
-![](https://github.com/TupoJohn/UF3_A4-Wordpress/blob/main/4.%20Iniciamos%20sesi%C3%B3n%20para%20acceder%20a%20wordpress.PNG)# 
+![](https://github.com/TupoJohn/UF3_A4-Wordpress/blob/main/4.%20Iniciamos%20sesi%C3%B3n%20para%20acceder%20a%20wordpress.PNG)
 
 
-# 
+# Documentación técnica
+### 1. Requerimientos necesarios para instalar el gestor de contenidos.
+* Una opción sería crearlo en local sobre un servidor XAMPP o LAMPP y posteriormente subirlo a un hosting .
+* Otra opción que ha tenido mucho éxito es hacer uso de algunas empresas de hosting que ya proveen  una lista de CMS a instalar (WordPress, Joomla) facilitándote el proceso. Ejemplo de estas empresas de hosting sería hostinger, 1&1 o cdmon. Por ejemplo, una de las ventajas de estas empresas es que ofrece en un solo clic, desde tu panel de control la posibilidad de  instalar tus aplicaciones preferidas, para configurar y publicar tu web de forma fácil y rápida.
 
+### 2. Documentación técnica en las lenguas oficiales
 
